@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "auth-background",
+      "description": "A background image for the authentication page showing a medical professional.",
+      "imageUrl": "https://images.unsplash.com/photo-1662997777051-f50b550bff53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkb2N0b3IlMjBob3NwaXRhbHxlbnwwfHx8fDE3NzEwNzg4NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor hospital"
+    },
+    {
+      "id": "map-dashboard",
+      "description": "A placeholder map view for the dashboard showing donor locations.",
+      "imageUrl": "https://images.unsplash.com/photo-1717343824623-06293a62a70d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaXR5JTIwbWFwfGVufDB8fHx8MTc3MTEyNDg3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    }
+  ]
+}
